@@ -1,0 +1,20 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.env*
+
+# Android
+android/
+*.apk
+*.aar
+*.jks
+
+# iOS
+ios/
+*.ipa
+
+# Expo
+expo-env.d.ts
